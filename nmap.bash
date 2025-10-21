@@ -87,4 +87,5 @@ for ((octet3=start_octet3; octet3<=end_octet3; octet3++)); do
         fi
     done
 done
+echo "nmap completed." >> "$OUTPUTFILE"
 echo "nmap completed. Results saved in $OUTPUTFILE"
